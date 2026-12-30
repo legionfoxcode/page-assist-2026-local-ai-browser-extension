@@ -1,5 +1,5 @@
-Changes in this build
+== 1.5.98 (2026-12-19) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- improved playlist parsing
+- fixed race in shutdown path
+- better subtitle handling

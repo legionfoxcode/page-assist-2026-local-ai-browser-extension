@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Page Assist 2026 logo" width="96"></p>
 <h1 align="center">Page Assist 2026</h1>
 <p align="center">Free browser extension that adds a sidebar and a ChatGPT-style web UI for Ollama, Chrome AI and any OpenAI compatible model</p>
+<p align="center"><b>Page Assist 2026 1.5.98 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -179,6 +180,14 @@ The browsers run everywhere, so the extension installs on macOS and Linux throug
 From the project's Chrome Web Store listing, at 1280 by 800. One shows the sidebar on a YouTube page, the other the web UI chat screen with the greeting reply.
 
 </details>
+
+<details>
+<summary>Where can I download Page Assist 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Page Assist 2026 1.5.98 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: page assist 2026 free download, page assist 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
