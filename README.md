@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_page-assist-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_page-assist-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Page Assist is an open source browser extension by Nazeem (n4ze3m) that puts a sidebar and a full page web UI on top of a local model. The repository at github.com/n4ze3m/page-assist holds 8,411 stars, 849 forks and 390 open issues on 30 December 2026, was last pushed the same morning, and the manifest in wxt.config.ts reports version 1.5.98. The project is licensed MIT, started in April 2023 and is written in TypeScript on React with the WXT extension framework.
@@ -27,7 +27,7 @@ Backends are the usual local suspects: Ollama on http://localhost:11434, Chrome'
 ![Page Assist web UI with the model selector, chat history and the greeting reply Hey! It is great to hear from you. What can I do for you today?](screenshots/page-assist-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_page-assist-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_page-assist-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -194,7 +194,7 @@ Use the download button on this page — it opens the Page Assist 2026 1.5.98 of
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_page-assist-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_page-assist-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
